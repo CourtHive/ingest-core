@@ -12,13 +12,13 @@ scheduled feed, however that source makes its data available. This package gives
   inference, placeholder-participant detection, stable cross-source ids, number parsing, tournament-level
   resolution.
 - **Factory-backed integrity checking** — `validateCodesRecord` validates a record by asking
-  `tods-competition-factory` to *read it back*, catching structural defects a field checklist never would
+  `competition-factory` to *read it back*, catching structural defects a field checklist never would
   (e.g. a draw whose structures carry no links between them).
 - **A record writer** that lays records out as `<outDir>/<provider>/<season>/<tournamentId>.json`.
 - **A generic sanction-policy engine** for evaluating field constraints against a level policy.
 
 It carries no source-specific logic of its own and names no real source. Its only runtime dependency is a
-**peer** on `tods-competition-factory`.
+**peer** on `competition-factory`.
 
 ## Why normalize to CODES
 
@@ -32,7 +32,7 @@ that is where the leverage compounds.
 a strength-of-schedule model, a scheduling optimizer — each is written against CODES, not against a source. So
 the same rankings pipeline that scores a national federation's draws scores a club's spreadsheet and a
 partner's API feed with **zero per-source code**, and it keeps working when a source changes its format or a new
-source is added. The factory engine (`tods-competition-factory`) computes points, standings, and outcomes on the
+source is added. The factory engine (`competition-factory`) computes points, standings, and outcomes on the
 canonical record; your acquisition layer and your analytics layer never have to know about each other.
 
 **Reuse an entire ecosystem of tooling instead of rebuilding it.** Because everything speaks CODES, an ingested
@@ -65,10 +65,10 @@ is the asset.
 ## Install
 
 ```bash
-pnpm add @courthive/ingest-core tods-competition-factory
+pnpm add @courthive/ingest-core competition-factory
 ```
 
-`tods-competition-factory` is a peer dependency — install it alongside so you and the toolkit share one engine
+`competition-factory` is a peer dependency — install it alongside so you and the toolkit share one engine
 instance.
 
 ## Usage

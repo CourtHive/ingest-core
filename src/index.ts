@@ -3,7 +3,7 @@
 // Bring your own site adapters; this package provides the adapter contract,
 // a registry, TODS/CODES normalization, factory-backed integrity checking,
 // and a generic sanction-policy engine. Its only runtime dependency is a
-// peer on `tods-competition-factory`.
+// peer on `competition-factory`.
 //
 // See `examples/exampleAdapter.ts` for a reference adapter against a
 // fictional federation.

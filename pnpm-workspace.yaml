@@ -17,7 +17,7 @@
 # `tods-competition-factory@6.38.0` when it hits the window, which works once
 # and then rots at the next release.
 minimumReleaseAgeExclude:
-  - 'tods-competition-factory'
+  - 'competition-factory'
   - 'courthive-*'
   - '@courthive/*'
 
