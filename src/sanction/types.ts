@@ -1,7 +1,7 @@
 /**
  * The sanction POLICY layer — what a governing body permits.
  *
- * CODES (`tods-competition-factory`) models the sanction *instance*: the decision a body made about
+ * CODES (`competition-factory`) models the sanction *instance*: the decision a body made about
  * one competition. This layer models the *rulebook that produced it* — the levels a body defines,
  * what each permits, and which of those permissions a downstream organiser may not override.
  *
