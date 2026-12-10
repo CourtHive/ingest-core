@@ -1,5 +1,16 @@
 # Changelog
 
+## [1.0.0](https://github.com/CourtHive/ingest-core/compare/v0.3.8...v1.0.0) (2026-12-10)
+
+
+### ⚠ BREAKING CHANGES
+
+* the peer dependency is now `competition-factory` `^8.0.0` in place of `tods-competition-factory` `^7.30.0`. Install `competition-factory` alongside this package.
+
+### Features
+
+* depend on competition-factory 8.0 ([#107](https://github.com/CourtHive/ingest-core/issues/107)) ([4879bce](https://github.com/CourtHive/ingest-core/commit/4879bce5f5b6fcfeba4f9c1b1007480ba687f1fe))
+
 ## [0.3.8](https://github.com/CourtHive/ingest-core/compare/v0.3.7...v0.3.8) (2026-11-28)
 
 
