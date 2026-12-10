@@ -8,8 +8,8 @@
 //   validateCodesRecord(record)                    -> factory reads it back
 //   writeCodesRecord(record, { provider })           -> codes/<provider>/<season>/<id>.json
 
-import type { Tournament } from 'tods-competition-factory';
 import type { FederationDataAdapter, AdapterResult, DateRange, TournamentSummary } from '@courthive/ingest-core';
+import type { Tournament } from 'competition-factory';
 
 // Replace with your source's real host / identifier shape.
 const EXAMPLE_HOST = 'tournaments.example-federation.test';

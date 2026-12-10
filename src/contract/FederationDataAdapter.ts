@@ -1,4 +1,4 @@
-import type { Tournament } from 'tods-competition-factory';
+import type { Tournament } from 'competition-factory';
 
 // Generalized adapter contract for federation-data ingestion.
 //

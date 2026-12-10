@@ -52,7 +52,7 @@ comments ship in the generated `.d.ts`.
 A field checklist confirms a record has the right keys. It cannot tell you the record is *loadable*
 — that a draw's structures carry links between them, that positions resolve, that the engine can
 actually read what you wrote. So validation round-trips the record through
-`tods-competition-factory`. When you add a normalization helper, the test that matters is whether
+`competition-factory`. When you add a normalization helper, the test that matters is whether
 the factory reads the result back, not whether the shape looks right.
 
 ## Commands
@@ -73,7 +73,7 @@ failure and is not one.
 
 ## Dependencies
 
-`tods-competition-factory` is a **peer** dependency, currently `^7.30.0` (the version the integrity checks are tested against), and it is the only runtime
+`competition-factory` is a **peer** dependency, currently `^8.0.0` (the version the integrity checks are tested against), and it is the only runtime
 dependency. Keep it that way: a toolkit that acquires dependencies becomes a toolkit people work
 around.
 
@@ -83,4 +83,4 @@ around.
 
 - `../courthive-rankings` — consumes CODES records and produces ranking snapshots
 - `../courthive-ingest` — a **separate** repository, despite the similar name
-- `../factory` — `tods-competition-factory`, the engine this validates against
+- `../factory` — `competition-factory`, the engine this validates against
