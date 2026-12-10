@@ -68,7 +68,7 @@
     "globals": "^17.7.0",
     "prettier": "3.10.2",
     "rimraf": "^6.0.0",
-    "competition-factory": "8.0.0",
+    "competition-factory": "8.0.1",
     "typescript": "6.0.3",
     "vitest": "^5.0.0"
   },
