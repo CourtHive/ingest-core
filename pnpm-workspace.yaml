@@ -4,8 +4,8 @@
 # which is exactly when it fails:
 #
 #   ERR_PNPM_MINIMUM_RELEASE_AGE_VIOLATION
-#   tods-competition-factory@6.38.0 was published at 2026-09-08T20:49:33Z,
-#   within the minimumReleaseAge cutoff
+#   (factory 6.38.0, published at 2026-09-08T20:49:33Z, was
+#   within the minimumReleaseAge cutoff)
 #
 # A factory bump therefore could not go green here until the package was a day
 # old — on a dependency we publish ourselves and control the contents of, where
@@ -14,10 +14,10 @@
 #
 # This takes the exempting form, so third-party supply-chain protection stays
 # on. Entries are deliberately UNVERSIONED: `pnpm install` auto-writes a pinned
-# `tods-competition-factory@6.38.0` when it hits the window, which works once
+# `<package>@<version>` entry when it hits the window, which works once
 # and then rots at the next release.
 minimumReleaseAgeExclude:
-  - 'tods-competition-factory'
+  - 'competition-factory'
   - 'courthive-*'
   - '@courthive/*'
 

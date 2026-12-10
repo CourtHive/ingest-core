@@ -1,4 +1,4 @@
-import type { TournamentLevelUnion } from 'tods-competition-factory';
+import type { TournamentLevelUnion } from 'competition-factory';
 
 // `Tournament.tournamentLevel` — the organisational scope of a competition (CLUB, REGIONAL,
 // NATIONAL, INTERNATIONAL, …), and until now produced by nothing.

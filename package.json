@@ -54,7 +54,7 @@
     "prepublishOnly": "pnpm run build"
   },
   "peerDependencies": {
-    "tods-competition-factory": "^7.30.0"
+    "competition-factory": "^8.0.0"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
@@ -66,9 +66,9 @@
     "eslint-plugin-prettier": "5.5.7",
     "eslint-plugin-sonarjs": "^4.1.0",
     "globals": "^17.7.0",
-    "prettier": "3.10.1",
+    "prettier": "3.10.2",
     "rimraf": "^6.0.0",
-    "tods-competition-factory": "7.51.0",
+    "competition-factory": "8.0.0",
     "typescript": "6.0.3",
     "vitest": "^5.0.0"
   },

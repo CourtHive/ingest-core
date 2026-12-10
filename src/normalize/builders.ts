@@ -8,7 +8,7 @@
 // cover the "I'm hand-authoring a tournamentRecord from foreign JSON"
 // path, which is the common shape for adapters.
 
-import type { MatchUp, PositionAssignment } from 'tods-competition-factory';
+import type { MatchUp, PositionAssignment } from 'competition-factory';
 
 /**
  * Compute the canonical `matchUp.drawPositions` for a SE bracket cell.
