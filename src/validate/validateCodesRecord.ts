@@ -1,6 +1,6 @@
-import { queryGovernor, syncEngine } from 'tods-competition-factory';
+import { queryGovernor, syncEngine } from 'competition-factory';
 
-import type { Tournament } from 'tods-competition-factory';
+import type { Tournament } from 'competition-factory';
 
 /**
  * Validate an assembled CODES record by ASKING THE FACTORY TO READ IT BACK.

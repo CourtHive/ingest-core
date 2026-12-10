@@ -4,7 +4,7 @@ import type {
   UnifiedPersonID,
   UnifiedTournamentID,
   UnifiedParticipantID,
-} from 'tods-competition-factory';
+} from 'competition-factory';
 
 // The one place every adapter records what an ingested element is called in the source
 // federation's system.
