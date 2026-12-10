@@ -27,7 +27,7 @@ Rule of thumb: if a change only helps *one* source, it is probably an adapter, n
 ## Writing an adapter (in your own project)
 
 ```ts
-import type { Tournament } from 'tods-competition-factory';
+import type { Tournament } from 'competition-factory';
 import {
   AdapterRegistry,
   isAdapterError,
@@ -74,7 +74,7 @@ pnpm lint           # eslint, zero warnings
 pnpm test           # vitest
 ```
 
-`tods-competition-factory` is a **peer dependency** — it is installed here only as a devDependency for
+`competition-factory` is a **peer dependency** — it is installed here only as a devDependency for
 building and testing.
 
 ## Conventions
