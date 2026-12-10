@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.0.1](https://github.com/CourtHive/ingest-core/compare/v1.0.0...v1.0.1) (2026-12-10)
+
+
+### Bug Fixes
+
+* **deps:** update competition-factory to 8.0.1 ([#116](https://github.com/CourtHive/ingest-core/issues/116)) ([991dc14](https://github.com/CourtHive/ingest-core/commit/991dc14b552091aa92f9ce230aa21cc381e2cd36))
+* **normalize:** emit schema-valid unified person ids ([#114](https://github.com/CourtHive/ingest-core/issues/114)) ([94d6837](https://github.com/CourtHive/ingest-core/commit/94d6837666c438d5353d75c370b468e65b42e0a5))
+
 ## [1.0.0](https://github.com/CourtHive/ingest-core/compare/v0.3.8...v1.0.0) (2026-12-10)
 
 
