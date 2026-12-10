@@ -1,5 +1,5 @@
 import type { AdapterResult, FederationDataAdapter } from './FederationDataAdapter';
-import type { Tournament } from 'tods-competition-factory';
+import type { Tournament } from 'competition-factory';
 
 // The conveyor's two phases, as an adapter surface.
 //

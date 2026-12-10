@@ -1,6 +1,6 @@
 import { createHash } from 'node:crypto';
 
-import type { Tournament, Venue } from 'tods-competition-factory';
+import type { Tournament, Venue } from 'competition-factory';
 
 /**
  * Give every scraped venue a STABLE identity.

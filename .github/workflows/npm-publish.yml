@@ -9,7 +9,7 @@ name: Publish to npm
 # (e.g. `v0.1.1`) to publish a tag that already exists.
 #
 # Matches the shape used by the other published CourtHive packages
-# (tods-competition-factory, @courthive/provider-config, @courthive/i18n,
+# (competition-factory, @courthive/provider-config, @courthive/i18n,
 # scoring-visualizations). Renamed from publish.yml so the filename matches the
 # ecosystem convention AND the trusted-publisher config registered on npm, which
 # names the workflow file explicitly.
@@ -56,7 +56,7 @@ jobs:
 
       # No link-override strip step here, unlike the other publish workflows.
       # This package has no `link:` overrides at all -- it depends on
-      # tods-competition-factory as a PEER dependency and never resolves a
+      # competition-factory as a PEER dependency and never resolves a
       # sibling checkout -- so the committed lockfile is publishable as-is and
       # can be enforced rather than deleted and re-resolved.
       - run: pnpm install --frozen-lockfile

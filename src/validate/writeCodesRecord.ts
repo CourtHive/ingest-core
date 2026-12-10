@@ -1,4 +1,4 @@
-import { tournamentGovernor } from 'tods-competition-factory';
+import { tournamentGovernor } from 'competition-factory';
 import { mkdir, writeFile } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
 
@@ -6,7 +6,7 @@ import { normalizeRecordStatusCodes } from '../normalize/statusCodes';
 import { ensureVenueIdentity } from '../normalize/venueIdentity';
 import { validateCodesRecord } from './validateCodesRecord';
 
-import type { Tournament } from 'tods-competition-factory';
+import type { Tournament } from 'competition-factory';
 
 export class CodesValidationError extends Error {
   readonly errors: string[];

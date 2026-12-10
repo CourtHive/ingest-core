@@ -2,7 +2,7 @@ import { describe, it, expect } from 'vitest';
 
 import { deriveVenueId, deriveCourtId, deriveLocalityId, ensureVenueIdentity, normalizeVenueName, SYNTHESIZED_IDENTITY } from './venueIdentity';
 
-import type { Tournament } from 'tods-competition-factory';
+import type { Tournament } from 'competition-factory';
 
 /**
  * The property under test is STABILITY, not shape. An id that is merely present satisfies the
