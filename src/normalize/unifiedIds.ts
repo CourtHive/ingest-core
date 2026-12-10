@@ -58,28 +58,15 @@ export function localId(origin: OriginOrganisation, ...parts: (string | number)[
   return [origin.idPrefix, ...parts].join('-');
 }
 
-// The Unified*ID shapes are the factory's own. This module used to declare local MIRRORS of them
-// (`IngestTournamentID` and friends), because `UnifiedTournamentID.isOrigin` and `UnifiedDrawID`
-// were not yet in a published factory. Both shipped in 6.27.0, below this package's peer floor
-// (^7.1.0), so the tournament, event and draw grains are now the factory types themselves.
-//
-// The participant and person grains keep ONE field the factory does not declare: `isOrigin`. The
-// helpers below have always written it at every grain, and the factory's concept doc states the
-// at-most-one-origin rule for every member of the family, but `UnifiedParticipantID` and
-// `UnifiedPersonID` have no such field. That is a real gap rather than something to delete, so it is
-// stated here as an intersection rather than hidden behind a mirror. Closing it (the factory adds
-// the field, or these helpers stop writing it) is an owner decision.
-
 /** @deprecated the factory's `UnifiedTournamentID`; import that instead. Kept so importers of 0.2.x compile. */
 export type IngestTournamentID = UnifiedTournamentID;
 /** @deprecated the factory's `UnifiedEventID`; import that instead. Kept so importers of 0.2.x compile. */
 export type IngestEventID = UnifiedEventID;
 /** @deprecated the factory's `UnifiedDrawID`; import that instead. Kept so importers of 0.2.x compile. */
 export type IngestDrawID = UnifiedDrawID;
-/** The factory's `UnifiedParticipantID` plus `isOrigin`, which it does not declare (see above). */
+/** The participant-level origin marker is part of the existing ingest contract. */
 export type IngestParticipantID = UnifiedParticipantID & { isOrigin?: boolean };
-/** The factory's `UnifiedPersonID` plus `isOrigin`, which it does not declare (see above). */
-export type IngestPersonID = UnifiedPersonID & { isOrigin?: boolean };
+export type IngestPersonID = UnifiedPersonID;
 
 const identity = (origin: OriginOrganisation) => ({
   organisationId: origin.organisationId,
@@ -129,7 +116,7 @@ export function originParticipantIds(
 
 /** The source's id for a PERSON. */
 export function originPersonIds(origin: OriginOrganisation, personId: string | number): IngestPersonID[] {
-  return [{ ...identity(origin), personId: String(personId), isOrigin: true }];
+  return [{ ...identity(origin), personId: String(personId) }];
 }
 
 function optionalIds(ids: Record<string, string | number | undefined>): Record<string, string> {
