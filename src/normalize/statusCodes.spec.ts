@@ -1,4 +1,4 @@
-import { mocksEngine, queryGovernor } from 'tods-competition-factory';
+import { mocksEngine, queryGovernor } from 'competition-factory';
 import { describe, expect, it } from 'vitest';
 
 import { normalizeMatchUpStatusCodes, normalizeRecordStatusCodes } from './statusCodes';
