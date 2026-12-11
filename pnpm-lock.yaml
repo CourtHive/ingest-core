@@ -201,8 +201,8 @@ importers:
         specifier: 8.74.0
         version: 8.74.0(eslint@10.16.0)(typescript@6.0.3)
       competition-factory:
-        specifier: 8.0.1
-        version: 8.0.1
+        specifier: 8.1.0
+        version: 8.1.0
       eslint:
         specifier: 10.16.0
         version: 10.16.0
@@ -571,8 +571,8 @@ packages:
     resolution: {integrity: sha512-XWAtwJ6OHO+tj0EKCs0Y2UamnyOxseZWltU4x2U2wh8g4AigdjwvtUjvLP2tqkA/avxHEtzxNaqGq/YGNwckKg==}
     engines: {node: '>=18'}
 
-  competition-factory@8.0.1:
-    resolution: {integrity: sha512-xptIqn7lzGwCqzJkq6n41pneki1c4HD7FFikGdq1OoRaTGfNwmDanwnd7RJirPLTtgfmsXvUTr4vOuJpDc17RA==}
+  competition-factory@8.1.0:
+    resolution: {integrity: sha512-ri49dzsf5QacaZ1nNhGDgvafwvy07XiuIzGfjF3BDeVycrZdiKxrb+d91Jn5mIjR+oQLJakSf/J5OJzT61X1QA==}
     engines: {node: '>=24'}
 
   cross-spawn@7.0.6:
@@ -1438,7 +1438,7 @@ snapshots:
 
   chai@6.3.0: {}
 
-  competition-factory@8.0.1: {}
+  competition-factory@8.1.0: {}
 
   cross-spawn@7.0.6:
     dependencies:
