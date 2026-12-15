@@ -207,8 +207,8 @@ importers:
         specifier: 8.75.0
         version: 8.75.0(eslint@10.17.0(jiti@2.7.0))(typescript@6.0.3)
       competition-factory:
-        specifier: 8.3.0
-        version: 8.3.0
+        specifier: 8.3.1
+        version: 8.3.1
       eslint:
         specifier: 10.17.0
         version: 10.17.0(jiti@2.7.0)
@@ -704,8 +704,8 @@ packages:
     resolution: {integrity: sha512-k7ndgKhwoQveBL+/1tqGJYNz097I7WOvwbmmU2AR5+magtbjPWQTS1C5vzGkBC8Ym8UWRzfKUzUUqFLypY4Q+w==}
     engines: {node: '>=20'}
 
-  competition-factory@8.3.0:
-    resolution: {integrity: sha512-hms0SClNuzf10gMsOfO7p1EhySIOByKtp699GImJrxTW/Kgx3UttsonHCwl3oqyR0qnTHId1v5vlIyto7zvF8Q==}
+  competition-factory@8.3.1:
+    resolution: {integrity: sha512-WOMxNLhB7fnDY1m5FAYeB5sa8ZoGeAFTuIEB+7IhILRV1ZXHvO4lBJKzOR0dkO078kWPvwdIkMPfSqnIeUMmqg==}
     engines: {node: '>=24'}
 
   conventional-changelog-angular@9.4.1:
@@ -1865,7 +1865,7 @@ snapshots:
       strip-ansi: 7.2.0
       wrap-ansi: 9.0.2
 
-  competition-factory@8.3.0: {}
+  competition-factory@8.3.1: {}
 
   conventional-changelog-angular@9.4.1:
     dependencies:
