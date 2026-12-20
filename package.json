@@ -39,7 +39,7 @@
     "LICENSE"
   ],
   "sideEffects": false,
-  "packageManager": "pnpm@12.27.0",
+  "packageManager": "pnpm@12.29.0",
   "engines": {
     "node": ">=24"
   },
@@ -50,25 +50,29 @@
     "format": "prettier --write \"src/**/*.ts\" \"examples/**/*.ts\"",
     "test": "TZ=UTC vitest --run",
     "test:watch": "TZ=UTC vitest",
-    "prepare": "pnpm run build",
-    "prepublishOnly": "pnpm run build"
+    "prepare": "husky && pnpm run build",
+    "prepublishOnly": "pnpm run build",
+    "commitlint": "commitlint --edit"
   },
   "peerDependencies": {
     "competition-factory": "^8.0.0"
   },
   "devDependencies": {
+    "@commitlint/cli": "^21.2.0",
+    "@commitlint/config-conventional": "^21.2.0",
     "@eslint/js": "^10.0.1",
-    "@types/node": "26.6.11",
-    "@typescript-eslint/eslint-plugin": "8.74.0",
-    "@typescript-eslint/parser": "8.74.0",
-    "eslint": "10.16.0",
-    "eslint-config-prettier": "10.1.9",
+    "@types/node": "26.6.12",
+    "@typescript-eslint/eslint-plugin": "8.76.0",
+    "@typescript-eslint/parser": "8.76.0",
+    "eslint": "10.17.0",
+    "eslint-config-prettier": "10.2.0",
     "eslint-plugin-prettier": "5.5.7",
     "eslint-plugin-sonarjs": "^4.1.0",
     "globals": "^17.7.0",
-    "prettier": "3.10.2",
+    "husky": "^9.1.7",
+    "prettier": "3.10.3",
     "rimraf": "^6.0.0",
-    "competition-factory": "8.0.1",
+    "competition-factory": "8.6.0",
     "typescript": "6.0.3",
     "vitest": "^5.0.0"
   },
