@@ -1,5 +1,25 @@
 # Changelog
 
+## [1.0.2](https://github.com/CourtHive/ingest-core/compare/v1.0.1...v1.0.2) (2026-12-20)
+
+
+### Bug Fixes
+
+* **deps:** update competition-factory to 8.1.0 ([#120](https://github.com/CourtHive/ingest-core/issues/120)) ([2624e96](https://github.com/CourtHive/ingest-core/commit/2624e967457b8663ec41bcab2792b41a56b9fc84))
+* **deps:** update competition-factory to 8.1.1 ([#123](https://github.com/CourtHive/ingest-core/issues/123)) ([ef31afa](https://github.com/CourtHive/ingest-core/commit/ef31afac084df3bed409d4c6c8e0460224e9e47c))
+* **deps:** update competition-factory to 8.2.0 ([#127](https://github.com/CourtHive/ingest-core/issues/127)) ([98a201c](https://github.com/CourtHive/ingest-core/commit/98a201cb8bc5dcadad91de9e8e78ad7c6585c99c))
+* **deps:** update competition-factory to 8.3.0 ([#130](https://github.com/CourtHive/ingest-core/issues/130)) ([297c227](https://github.com/CourtHive/ingest-core/commit/297c2279955eff49827f2fa442beebda50f172b5))
+* **deps:** update competition-factory to 8.3.1 ([#131](https://github.com/CourtHive/ingest-core/issues/131)) ([aafd583](https://github.com/CourtHive/ingest-core/commit/aafd583b9f4c7c5060ea2944afdc475cac85d4e2))
+* **deps:** update competition-factory to 8.3.2 ([#132](https://github.com/CourtHive/ingest-core/issues/132)) ([1e88e06](https://github.com/CourtHive/ingest-core/commit/1e88e06e8002229ec3cbc2ff46b45d62f373a3df))
+* **deps:** update competition-factory to 8.4.0 ([#134](https://github.com/CourtHive/ingest-core/issues/134)) ([d49e2b6](https://github.com/CourtHive/ingest-core/commit/d49e2b68353ef0e536a36dc11034347a74e6071e))
+* **deps:** update competition-factory to 8.5.0 ([#136](https://github.com/CourtHive/ingest-core/issues/136)) ([63484dc](https://github.com/CourtHive/ingest-core/commit/63484dc441a429f68c2530a68309f448fed47286))
+* **deps:** update competition-factory to 8.6.0 ([#139](https://github.com/CourtHive/ingest-core/issues/139)) ([8245066](https://github.com/CourtHive/ingest-core/commit/8245066a10af59a7e56c8ab286c582df929398e8))
+
+
+### Documentation
+
+* **readme:** point agents and integrators to the factory skills ([#124](https://github.com/CourtHive/ingest-core/issues/124)) ([e1fb008](https://github.com/CourtHive/ingest-core/commit/e1fb00815653578696f5546777c57f344868fc37))
+
 ## [1.0.1](https://github.com/CourtHive/ingest-core/compare/v1.0.0...v1.0.1) (2026-12-10)
 
 
