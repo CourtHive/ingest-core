@@ -223,7 +223,7 @@ importers:
         version: 4.2.3(eslint@10.17.0(jiti@2.7.0))
       globals:
         specifier: ^17.7.0
-        version: 17.15.0
+        version: 17.15.1
       husky:
         specifier: ^9.1.7
         version: 9.1.7
@@ -919,8 +919,8 @@ packages:
     resolution: {integrity: sha512-1pgFdhK3J2LeM+dVf2Pd424yHx2ou338lC0ErNP2hPx4j8eW1Sp0XqSjNxtk6Tc4Kr5wlWtSvz8cn2yb7/SG/w==}
     engines: {node: '>=20'}
 
-  globals@17.15.0:
-    resolution: {integrity: sha512-OyBOdPnzu9B2lFpums9/4wcyNHx4haAxY2X5PgO9LqCvXJgKYMMr/1y4TU7om/vTy4eYqRsVes1ZTJEJYKap8Q==}
+  globals@17.15.1:
+    resolution: {integrity: sha512-F38EYmQkyFjZRJYF47oJBW7OrGX7bwqDeMJVty5FjcsaP7yxt32w+cx+4unNrLBwfkGTiyDu1S+cHj+/ZL+7gQ==}
     engines: {node: '>=18'}
 
   hashery@1.5.1:
@@ -1953,7 +1953,7 @@ snapshots:
       bytes: 3.1.2
       eslint: 10.17.0(jiti@2.7.0)
       functional-red-black-tree: 1.0.1
-      globals: 17.15.0
+      globals: 17.15.1
       jsx-ast-utils-x: 0.1.0
       lodash.merge: 4.6.2
       minimatch: 11.0.9
@@ -2082,7 +2082,7 @@ snapshots:
     dependencies:
       ini: 6.0.0
 
-  globals@17.15.0: {}
+  globals@17.15.1: {}
 
   hashery@1.5.1:
     dependencies:
