@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.4](https://github.com/CourtHive/ingest-core/compare/v1.0.3...v1.0.4) (2026-12-26)
+
+
+### Bug Fixes
+
+* **deps:** update competition-factory to 8.7.1 ([#151](https://github.com/CourtHive/ingest-core/issues/151)) ([5327528](https://github.com/CourtHive/ingest-core/commit/5327528be46bc9581b3a78e1fdd1692e688f2a46))
+
 ## [1.0.3](https://github.com/CourtHive/ingest-core/compare/v1.0.2...v1.0.3) (2026-12-25)
 
 
